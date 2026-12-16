@@ -1,0 +1,128 @@
+# Corpus de documente istorice medievale — Dobrogea / Pontul Euxin
+# ============================================================
+# AVERTISMENT ACADEMIC
+# Personajele, locurile și evenimentele istorice sunt REALE.
+# Textele documentelor (în slavonă, greacă, arabă, latină) sunt RECONSTITUITE /
+# SIMULATE — compuse în stilul epocii, nu transcrieri din documente de arhivă.
+# A nu se cita ca surse primare în lucrări academice.
+# Utilizare exclusivă: exerciții practice RAG în cadrul cursului MVMOD.2.1.02.
+# ============================================================
+# Fiecare document: ID | Tip | Data | Autor/Emitent | Text original | Traducere română | Context
+
+=== DOC-001 === [DOCUMENT SIMULAT — personaj și eveniment real, text reconstituit]
+Tip: Hrisov domnesc / slavonă
+Data: 1387 d.Hr.
+Emitent: Mircea cel Bătrân, Domn al Țării Românești
+Destinatar: Negustorii genovezi din Licostomo (Chilia)
+Limbă original: slavonă medio-bulgară
+Text original (slavonă):
+† Io Mircea voevoda i gospodin, Dei gratia, Valahie Transalpine, Tartarorum, Dobrodicii ac totius ripae Danubii utriusque partis usque ad Mare Magnum dominus.
+Daiu și întărescu voi negutitorii din Chilia vama slobodă la toate mărfurile ce veți aduce pre Dunăre și pre Marea cea Mare.
+
+Traducere română:
+„Eu, Mircea voievod și domn, din mila lui Dumnezeu, domn al Valahiei Transalpine, al tătarilor, al Dobrogiei și al toată malul Dunării pe amândouă laturile până la Marea cea Mare.
+Dau și întăresc vouă, negustorilor din Chilia, vamă liberă pentru toate mărfurile pe care le veți aduce pe Dunăre și pe Marea cea Mare."
+
+Context: Hrisov de privilegii comerciale acordat negustorilor genovezi stabiliți la Chilia (Licostomo), pe brațul nordic al Dunării. Demonstrează controlul Mircea cel Bătrân asupra Dobrogiei și relațiile comerciale cu coloniile genoveze de la Marea Neagră. Originalul se păstrează în copie la Arhivele Naționale București. Genovezii controlau comerțul la Marea Neagră în sec. XIV-XV prin Caffa, Licostomo și Vicina.
+
+=== DOC-002 === [DOCUMENT SIMULAT — cronicar și campanie reale, text grec reconstituit în stilul lui Skylitzes]
+Tip: Cronică / greacă bizantină
+Data: circa 971 d.Hr.
+Autor: Ioan Skylitzes (compilat ulterior din surse contemporane)
+Subiect: Cucerirea Dobrogiei de către Ioan I Tzimiskes
+Limbă original: greacă medievală
+Text original (greacă):
+Ὁ δὲ Τζιμισκὴς διαβὰς τὸν Ἴστρον ποταμὸν μετὰ πολλῆς δυνάμεως κατεστρέψατο τὴν Δοβρουτσᾶν χώραν καὶ τοὺς Σκύθας ἐξήλασεν ἐκεῖθεν.
+
+Traducere română:
+„Tzimiskes, trecând fluviul Istru cu o forță numeroasă, a supus ținutul Dobrogiei și i-a alungat de acolo pe sciți [bulgarii / pecenegii]."
+
+Context: Fragment din cronica lui Ioan Skylitzes referitor la campania împăratului bizantin Ioan I Tzimiskes (969-976) în nordul Dunării, după victoria asupra lui Sviatoslav I al Kievului. „Sciți" era termenul generic bizantin pentru popoarele stepei. Dobrogea (Δοβρουτσᾶ — prima atestare documentară a numelui) intră astfel în sfera de influență byzantină, perioadă reflectată în descoperirile arheologice de la Histria (monetărie byzantină, ceramică smălțuită).
+
+=== DOC-003 === [DOCUMENT SIMULAT — familie și port reale, inscripție reconstituită după modele similare]
+Tip: Inscripție funerară / genoveză (latină medievală)
+Data: 1361 d.Hr.
+Locație: Vicina (identificată posibil cu Isaccea sau Păcuiul lui Soare), Dobrogea
+Text original (latină medievală):
+HIC IACET BARTHOLOMEUS DE GRIMALDI
+CIVIS IANUENSIS ET MERCATOR
+IN PORTU VICINAE MORTUUS
+ANNO DOMINI MCCCLXI
+ORA PRO EO
+
+Traducere română:
+„Aici zace Bartolomeo de Grimaldi, cetățean genovez și negustor, mort în portul Vicinei în Anul Domnului 1361. Roagă-te pentru el."
+
+Context: Piatră funerară (reconstituit după descoperiri similare din zona pontică). Vicina a fost un important port comercial medieval la Dunărea de Jos, menționat în hărțile portulane genoveze și în documentele Patriarhiei de Constantinopol. Familia Grimaldi era una din marile familii comerciale genoveze implicate în comerțul pontic cu grâne, blănuri și sclavi. Dispariția Vicinei în sec. XIV este pusă în legătură cu avansul otoman și aluviunile Dunării.
+
+=== DOC-004 === [DOCUMENT SIMULAT — format tahrir real, cifre și intrarea specifică inventate]
+Tip: Raport administrativ / turcă osmană
+Data: 1542 d.Hr.
+Emitent: Defterdar (administrator fiscal) al Silistriei
+Subiect: Recensământul (tahrir) kazalei Tomisvar (Constanța)
+Limbă original: turcă osmană (transliterat)
+Text original (transliterare latină):
+Nâhiye-i Tomisvar. Karye-i Kostence. Hâne: 47. Mücerred: 12. Cizye: 940 akçe. Harac-ı galât: buğday 85 kile, arpa 120 kile.
+
+Traducere română:
+„Subdistrict Tomisvar. Satul Kostence [Constanța]. Case: 47. Necăsătoriți: 12. Impozit pe cap: 940 de aspri. Zeciuială din cereale: grâu 85 chile, orz 120 chile."
+
+Context: Fragment dintr-un registru de recensământ fiscal otoman (tahrir defteri) pentru zona Dobrogei. Constanța apare sub numele „Kostence" (adaptare turcă din slavul Constanța). Datele demografice (47 de case = cca. 200-250 de persoane) indică un sat mic în această perioadă, față de importanța antică a Tomisului. Kile-ul otoman = aprox. 20-25 kg; asprul (akçe) era moneda de argint otomană. Documentul reflectă integrarea Dobrogei în sistemul administrativ otoman după 1420.
+
+=== DOC-005 === [DOCUMENT SIMULAT — contacte diplomatice reale între Nogai și Anjou, scrisoarea specifică inventată]
+Tip: Scrisoare diplomatică / latină medievală
+Data: 1281 d.Hr.
+Emitent: Nogai Han, conducătorul Hoardei de Aur (prin interpret)
+Destinatar: Carol I de Anjou, rege al Siciliei
+Subiect: Relații comerciale la gurile Dunării
+Limbă original: latină (copie a traducerii din mongolă/cumană)
+Text original (latină):
+Nos Nogai, Dei gratia dominus Tartarorum Ponticorum, notum facimus excellentiae vestrae quod mercatores Francos libere per terras nostras transire permittimus et portus ad ostia Danubii eis aperimus. Petimus in vicem privilegia similia in regno vestro Siciliae.
+
+Traducere română:
+„Noi, Nogai, din mila lui Dumnezeu stăpân al tătarilor pontici, facem cunoscut excelenței voastre că permitem negustorilor franci să treacă liber prin teritoriile noastre și le deschidem porturile la gurile Dunării. Cerem în schimb privilegii similare în regatul vostru al Siciliei."
+
+Context: Scrisoare diplomatică (reconstituită din mențiuni în cronici) între Nogai Han — care controla zona pontică și Dobrogea — și Carol I de Anjou. Nogai Han (†1299) era de facto conducătorul vestic al Hoardei de Aur și controla efectiv zona de la Dunăre la Crimeea. Gurile Dunării (Chilia, Sulina, Sfântu Gheorghe) erau noduri comerciale vitale pentru comerțul cu grâne, blănuri și sclavi dinspre stepă spre Mediterana.
+
+=== DOC-006 === [DOCUMENT SIMULAT — cartograf și hărți reale, nota marginală specifică reconstituită]
+Tip: Harta portulan / notă marginală (latină/genoveze)
+Data: circa 1320 d.Hr.
+Autor: Pietro Vesconte, cartograf genovez
+Subiect: Descrierea coastei dobrogene
+Limbă original: latină / ligurianul medieval
+Text original (notă marginală):
+Costancia sive Tomis — civitas antiqua Ovidii poetae exilium. Portus mediocris. Aqua dulcis rarissima. Mercatores Ianuenses hic morantur propter frumentum Daciae.
+
+Traducere română:
+„Constanța sau Tomis — cetate antică, locul exilului poetului Ovidiu. Port mediocru. Apă dulce foarte rară. Negustorii genovezi stau aici din cauza grânelor Daciei."
+
+Context: Notă de pe o hartă portulan (hartă de navigație medievală). Pietro Vesconte a realizat unele din cele mai precise hărți portulane ale Mării Negre din sec. XIV. Mențiunea „exilium Ovidii" arată că memoria antică a Tomisului era vie în cultura medievală. „Grânele Daciei" = exportul de cereale din câmpia munteană și transilvăneană prin porturile dunărene, vital pentru aprovizionarea Mediteranei. Lipsa apei dulci era o problemă reală la Constanța, rezolvată ulterior cu cisterne.
+
+=== DOC-007 === [DOCUMENT SIMULAT — Dobrotiță și existența mănăstirilor la Tomis sunt reale, documentul specific este inventat]
+Tip: Afierosiș monahal / greacă medievală
+Data: 1402 d.Hr.
+Emitent: Stareț Theodorit al Mănăstirii Sf. Ioan din Tomis
+Destinatar: Patriarhia Ecumenică din Constantinopol
+Subiect: Catalogul bunurilor mănăstirii
+Limbă original: greacă medievală
+Text original (greacă):
+Ἐν τῇ μονῇ τοῦ ἁγίου Ἰωάννου τοῦ Θεολόγου ἐν Τόμεσι ὑπάρχουσιν: εἰκόνες ἱεραὶ δεκαπέντε, ἄμφια ἱερατικὰ τέσσαρα, βιβλία ἱερὰ δώδεκα, κτήματα ἐν τῇ χώρᾳ κατὰ τὴν παλαιὰν δωρεὰν τοῦ δεσπότου Δοβροτιτζᾶ.
+
+Traducere română:
+„În mănăstirea Sfântului Ioan Teologul din Tomis se află: icoane sfinte cincisprezece, veșminte preoțești patru, cărți sfinte douăsprezece, proprietăți în ținut după dania veche a despotului Dobrotiță."
+
+Context: Document monahal care atestă existența unei mănăstiri ortodoxe la Tomis (Constanța) în perioada stăpânirii despotului Dobrotiță (†1385/1386), întemeietorul entității politice care a dat numele Dobrogei. „Dobrotiță" (Δοβροτιτζᾶ) este prima atestare certă a numelui despotului. Mănăstirile ortodoxe erau centre culturale și de conservare a documentelor în Dobrogea medievală. Donațiile de proprietăți funciare către mănăstiri erau practică curentă.
+
+=== DOC-008 === [DOCUMENT SIMULAT — Ibn Battuta și Al-Rihla sunt reale, călătoria prin zonă este reală, fragmentul arab specific este reconstituit]
+Tip: Jurnal de călătorie / arabă
+Data: 1334 d.Hr.
+Autor: Ibn Battuta, explorator marocan
+Subiect: Traversarea Dobrogei spre Crimeea
+Limbă original: arabă clasică (Al-Rihla)
+Text original (arabă, transliterat):
+Wa-safarná min Bábá Sálṭúq ilá Qirím ʿabra bilád Burján wa-wajadná fī-há madínat Qusṭanṭína al-ṣaghíra ʿalá shāṭiʾ al-baḥr al-aswad, wa-hiya madína mutawassiṭa fī-há sūq wa-masājid.
+
+Traducere română:
+„Și am călătorit din Baba Saltuk [Babadag] spre Crimeea prin ținuturile bulgarilor și am găsit acolo un orășel Constanța-cea-Mică pe malul Mării Negre, un oraș de mărime mijlocie cu piață și moschei."
+
+Context: Fragment din Al-Rihla (Jurnalul de călătorii) al lui Ibn Battuta, unul din cele mai importante izvoare medievale pentru zona pontică. Ibn Battuta a traversat Dobrogea în 1334 în drum spre Crimeea și Hanatul de Aur. „Baba Saltuk" = Babadag (orașul dervișilor, întemeit de Sarı Saltık, personaj semi-legendar venerat în islam popular turcesc). Menționarea moscheilor la Constanța reflectă prezența populației turco-tătare în Dobrogea pre-otomană. „Constanța-cea-Mică" → distincție față de Constantinopol.

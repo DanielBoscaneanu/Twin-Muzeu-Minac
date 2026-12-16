@@ -1,0 +1,150 @@
+# Corpus de inscripții greco-latine — MINAC Constanța
+# Sursa: date simulate inspirate din colecția reală MINAC
+# Fiecare inscripție: ID | Tip | Locație | Text original | Traducere română | Context
+
+=== INS-001 ===
+Tip: Dedicație votive / greacă
+Locație: Histria, sec. III î.Hr.
+ID Artefact: ARH-018
+Text original (greacă):
+Διὶ Σωτῆρι Ἀπόλλωνι Ἰητρῷ καὶ Ἀσκληπιῷ εὐχήν.
+Ἁγνίας Δημητρίου ὑπὲρ τῆς ἰδίας ὑγείας.
+
+Traducere română:
+„Lui Zeus Sotir, lui Apollo Vindecătorul și lui Asclepios, ca rugăciune.
+Hagnias, [fiul lui] Demetrios, pentru sănătatea sa."
+
+Context: Tablă votivă de calcar. Dedicantul a oferit-o probabil la templul lui Apollo din Histria după recuperarea dintr-o boală gravă. Frecvența numelor derivate din Demetrios reflectă cultul Demeterei larg răspândit în colonia dobrogeană.
+
+=== INS-002 ===
+Tip: Epitaf funerar / greacă
+Locație: Tomis (Constanța), sec. II d.Hr.
+ID Artefact: ARH-006
+Text original (greacă):
+Ἀπολλόδωρος Μενάνδρου Ἱστριανός, ἐτῶν μβʹ.
+Ἡ γυνὴ καὶ τὰ τέκνα.
+Χαῖρε, παροδεῖτα.
+
+Traducere română:
+„Apollodoros, fiul lui Menandros, Histrianul, [în vârstă] de 42 de ani.
+Soția și copiii [au ridicat aceasta].
+Bucură-te, trecătorule."
+
+Context: Stelă funerară de calcar, 65 × 45 cm. Formula de salut pentru trecători (chaire, paroideita) este standard în epigrafía funerară greacă. Patronimul indică un cetățean de origine histriană stabilit la Tomis — migrație frecventă între cetățile pontice.
+
+=== INS-003 ===
+Tip: Dedicație votivă / latină
+Locație: Tomis (Constanța), sec. II-III d.Hr.
+ID Artefact: ARH-007
+Text original (latină):
+FORTUNAE
+SACRUM
+M(ARCUS) AURELIUS
+DAPHNIDIS
+DECURIO
+V(OTUM) S(OLVIT) L(IBENS) M(ERITO)
+
+Traducere română:
+„[Altarul] închinat Fortunei. Marcus Aurelius Daphnidis, decurion [al Tomisului], și-a împlinit votul cu bucurie și după merit."
+
+Context: Altar de marmură albă. Dedicantul, Marcus Aurelius Daphnidis, este un cetățean cu statut juridic roman (nomen gentilicum Aurelius, obținut probabil prin Constitutio Antoniniana, 212 d.Hr.) și un rol civic important ca decurion. Cognomenul Daphnidis indică origine greacă.
+
+=== INS-004 ===
+Tip: Inscripție publică / greacă
+Locație: Histria, sec. II d.Hr.
+Text original (greacă):
+Ἡ βουλὴ καὶ ὁ δῆμος ἐτίμησαν
+Μητρόδωρον Ἀπολλοδώρου
+φιλοτιμησάμενον κατὰ πολλοὺς τρόπους
+εἰς τὴν πατρίδα.
+
+Traducere română:
+„Sfatul și poporul [Histriei] l-au onorat pe Metrodoros, fiul lui Apollodoros, care a arătat în numeroase moduri dragostea sa față de patrie."
+
+Context: Inscripție de onoare gravată pe o bază de statuie. Demonstrează funcționarea instituțiilor democratice (boule = senat local, demos = adunarea populară) în cetățile pontice în epoca romană. Metrodoros este onorat pentru evergesia sa (acte de generozitate publică).
+
+=== INS-005 ===
+Tip: Ostracon comercial / greacă
+Locație: Histria, agora, sec. IV î.Hr.
+ID Artefact: ARH-024
+Text original (greacă):
+Σίτου μεδίμνοι κ
+τιμή δραχμαί ρν
+Κλεόμαχος ἔδωκεν Διονυσίωι
+
+Traducere română:
+„20 medimni de grâu. Preț: 150 drahme. Kleomachos a dat [cu împrumut/a plătit] lui Dionysios."
+
+Context: Ciob de ceramică reutilizat (ostracon), inscripție cu cerneală, 12 × 9 cm. Document comercial cotidian din agora Histriei. Un medimnos = aprox. 52 litri de cereale. Prețul de 7,5 drahme/medimnos se încadrează în prețurile cerealiere din lumea greacă sec. IV î.Hr.
+
+=== INS-006 ===
+Tip: Inscripție funerară / latină
+Locație: Tropaeum Traiani (Adamclisi), sec. II d.Hr.
+Text original (latină):
+D(IS) M(ANIBUS)
+TITUS FLAVIUS
+SABINUS MIL(ES)
+LEG(IONIS) XI CLAUD(IAE)
+VIX(IT) ANN(IS) XXXV
+MIL(ITAVIT) ANN(IS) XV
+HEREDES
+EX TEST(AMENTO) P(OSUIT/OSUERUNT)
+
+Traducere română:
+„Zeilor Mani [consacrat]. Titus Flavius Sabinus, soldat al Legiunii XI Claudia, a trăit 35 de ani, a servit 15 ani. Moștenitorii [l-au înmormântat] conform testamentului."
+
+Context: Stele funerară militară. Legiunea XI Claudia era staționată la Durostorum (Silistra). Vârsta de deces (35 ani) și serviciul de 15 ani sunt tipice pentru militarii romani. Formula Dis Manibus este standard în epitafurile latine.
+
+=== INS-007 ===
+Tip: Dedicație Zeus / greacă
+Locație: Callatis (Mangalia), sec. I î.Hr.
+Text original (greacă):
+Διὶ Ὑψίστωι
+Ζώσιμος Εὐτυχίδου
+κατ' ὄναρ
+
+Traducere română:
+„Lui Zeus Hypsistos [cel Preaînalt]. Zosimos, fiul lui Eutychides, după un vis."
+
+Context: Mic altar de calcar. Zeul Zeus Hypsistos (cel Preaînalt) era adesea asociat cu monotheismul pagan sau cu influențe iudaice. Formula kata onar (după un vis) indică că dedicantul a primit în vis o poruncă divină de a ridica altarul — motiv frecvent în pietatatea antică.
+
+=== INS-008 ===
+Tip: Inscripție constructivă / latină
+Locație: Tomis (Constanța), sec. III d.Hr.
+Text original (latină):
+IMP(ERATORI) CAES(ARI)
+M(ARCO) AUREL(IO) ANTONINO
+PIO FELICI AUG(USTO)
+ORDO TOMITANORUM
+DEVOTUS NUMINI
+MAIESTATIQUE EIUS
+
+Traducere română:
+„Împăratului Cezar Marcus Aurelius Antoninus, Pius, Felix, Augustus. Sfatul [cetății] Tomis, devotat divinității și maiestății sale."
+
+Context: Inscripție pe baza unei statui dedicată împăratului Caracalla (Marcus Aurelius Antoninus, 211-217 d.Hr.). Ordo Tomitanorum = senatul local al cetății. Demonstrează loialitatea cetăților pontice față de puterea imperială romană.
+
+=== INS-009 ===
+Tip: Inscripție bilingvă greacă-latină
+Locație: Histria, sec. II d.Hr.
+Text original (latină + greacă):
+[Latină] IOVI OPTIMO MAXIMO
+[Greacă] Διὶ Μεγίστωι
+[Latină] AURELIUS HELIODORUS
+DEC(URIO) HIS(TRIAE) V(OTUM) S(OLVIT)
+
+Traducere română:
+„[Latină] Lui Iupiter cel Bun și Preamare. [Greacă] Lui Zeus cel Preamare. Aurelius Heliodorus, decurion al Histriei, și-a împlinit votul."
+
+Context: Inscripție bilingvă rară, reflectând realitatea culturală a Histriei în epoca romană: o comunitate cu tradiții grecești profunde, integrată în structuri administrative latine. Dedicantul poartă nomen roman (Aurelius) și cognomen grec (Heliodorus).
+
+=== INS-010 ===
+Tip: Graffito comercial / greacă
+Locație: Histria, portul comercial, sec. III î.Hr.
+Text original (greacă):
+ΙΧΘΥΣ ΠΑΝΤΟΤΕ
+
+Traducere română:
+„Pește întotdeauna [= toată vremea pește / mereu pește bun]"
+
+Context: Graffito zgâriat pe un perete al unui depozit portuar. Probabil sloganul sau deviza unui negustor de pește din portul Histriei. Ιχθύς (ichthys = pește) va dobândi mai târziu semnificație creștină, dar în context secular sec. III î.Hr. este pur comercial. Demonstrează importanța economiei piscicolului în Histria antică.
