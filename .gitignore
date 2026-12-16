@@ -10,3 +10,6 @@ wheels/
 .venv
 
 .env
+
+# Exporturi locale ale temelor conversationale
+conversatie_*.json

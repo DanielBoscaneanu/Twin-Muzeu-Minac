@@ -13,7 +13,7 @@ load_dotenv()
 if LLM_PROVIDER == "groq":
     from groq import Groq
     client = Groq(api_key=os.environ.get("GROQ_API_KEY", ""))
-    MODEL_TEXT = "llama-3.3-70b-versatile"
+    MODEL_TEXT = "openai/gpt-oss-120b"
     MODEL_VISION = "llama-3.2-11b-vision-preview"
     BASE_URL = None
 elif LLM_PROVIDER == "ollama":
