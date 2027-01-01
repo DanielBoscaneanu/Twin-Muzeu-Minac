@@ -13,3 +13,12 @@ wheels/
 
 # Exporturi locale ale temelor conversationale
 conversatie_*.json
+
+# Checkpoint-uri locale ale tururilor L07
+.langgraph/
+
+# Indexuri locale, jurnal și fișiere temporare Word
+/.chromadb/
+/jurnal.jsonl
+/demo_curs/c05_jurnal_demo.jsonl
+**/~$*.docx
